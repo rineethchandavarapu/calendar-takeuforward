@@ -50,5 +50,30 @@ This project was developed using a cutting-edge stack to showcase technical prof
 - `src/app/globals.css`: The central design system powered by Tailwind v4 `@theme`.
 - `public/`: High-resolution assets for the immersive nature backdrop and branding.
 
+## 🌐 Deployment
+
+The project is optimized for deployment on **Vercel** with the following configuration:
+
+- **Framework Preset**: Next.js
+- **Node.js Version**: 20.x or 22.x
+- **Build Command**: `npm run build`
+- **Output Directory**: `.next`
+- **Root Directory**: `./` (Default)
+
+### Live Demo
+> [!TIP]
+> **Live Link**: [Your Vercel URL Here]
+
+---
+
+## ✅ Intern Task Checklist
+This project addresses the core requirements of the SWE Intern assessment:
+
+- [x] **Responsive UI**: Tested on Mobile, Tablet, and Desktop.
+- [x] **Theme Stability**: Fully functional Dark/Light mode toggle with persistence.
+- [x] **Data Integrity**: Notes are saved and retrieved correctly across sessions using LocalStorage.
+- [x] **Modern Tooling**: Implemented with Next.js 16 + Tailwind v4 + Framer Motion.
+- [x] **Code Quality**: Structured into reusable sub-components with a clean, centralized style architecture.
+
 ---
 *Developed for the Horizon Summer Internship Program - 2026*
