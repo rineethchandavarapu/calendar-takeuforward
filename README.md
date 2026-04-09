@@ -1,38 +1,54 @@
 # 🌲 Horizon Calendar 2026
 ### *Legacy Collection • Nature Edition*
 
-![Horizon Logo](./public/full_logo.png)
+<div align="center">
+  <img src="./public/full_logo.png" width="280" alt="Horizon Logo" />
+  <p><i>A premium, nature-themed interactive dashboard designed for mindful productivity.</i></p>
+</div>
 
-## Overview
-Horizon is a premium, nature-themed interactive calendar dashboard designed for high-end productivity and aesthetic clarity. Part of the **Legacy Collection**, this "Nature Edition" brings the tranquility of the outdoors into your digital workspace with deep emerald accents, smooth animations, and a focus on essential moments.
+---
 
-## Key Features
-- **Nature-Inspired Design**: A sleek, dark/light mode interface themed with forest greens and gold accents.
-- **Dynamic Discovery Logging**: A wide-format note-taking system to capture your daily "discoveries" and observations.
-- **Interactive Timeline**: Select ranges and navigate through months with fluid, horizontal transitions.
-- **Micro-Animations**: Powered by Framer Motion for a tactile, responsive feel.
-- **Local Persistence**: Your notes are saved locally in your browser so they never leave your machine.
+## 📝 Project Brief
+Horizon is an interactive digital wall calendar that bridges the gap between classic aesthetics and modern functionality. Built as part of a **Software Engineering Summer Intern Task**, this project demonstrates a commitment to high-end UI/UX, modern React patterns, and performance-first styling.
 
-## Technical Stack
-- **Framework**: Next.js 15 (App Router)
-- **Styling**: Tailwind CSS
-- **Animations**: Framer Motion
-- **Icons**: Lucide React
-- **Date Management**: date-fns
+The "Nature Edition" is centered around a "Digital Zen" philosophy—minimizing clutter while providing a tactile, responsive experience for logging daily discoveries and organizing time.
 
-## Getting Started
-1. Install dependencies:
+## 🚀 Technical Highlights
+This project was developed using a cutting-edge stack to showcase technical proficiency with the latest web standards:
+
+- **Next.js 16 (App Router)**: Utilizing the latest React 19 features including improved `useActionState` compatibility and optimized Server Components.
+- **Tailwind CSS v4**: Leveraging the new high-performance Oxide engine and CSS-first configuration for a streamlined build process.
+- **Framer Motion 12**: Implementing advanced physics-based micro-animations for month transitions and UI interactions.
+- **Date-Fns Architecture**: Robust date manipulation handling complex intervals and range selections.
+- **Zero-Latency Persistence**: LocalStorage integration for instant data retrieval without the overhead of external database calls for a personal-first experience.
+
+## ✨ Key Features
+- **Fluid Timeline Navigation**: Seamless transitions between months with physics-based directionality.
+- **Discovery Logging**: A dedicated space for capturing daily observations, reflections, and "Records of the Day."
+- **Intelligent Date Selection**: Support for single-day focus and multi-day range highlights.
+- **Immersive Theming**: A bespoke Dark/Light mode toggle that shifts the interface between a bright "Morning" aesthetic and a deep "Twilight" forest mode.
+
+## 🛠️ Installation & Setup
+
+1. **Clone & Install**:
    ```bash
    npm install
    ```
-2. Run the development server:
+
+2. **Run Development Server**:
    ```bash
    npm run dev
    ```
-3. Open [http://localhost:3000](http://localhost:3000) to view your calendar.
 
-## Design Philosophy
-Horizon is built on the principle of "Digital Zen." By removing clutter and focusing on a singular view of time and reflection, it transforms a standard productivity tool into a peaceful daily ritual.
+3. **Build for Production**:
+   ```bash
+   npm run build
+   ```
+
+## 📁 Project Structure
+- `src/app/page.js`: The core logic container, managing state for dates, ranges, and notes.
+- `src/app/globals.css`: The central design system powered by Tailwind v4 `@theme`.
+- `public/`: High-resolution assets for the immersive nature backdrop and branding.
 
 ---
-*Created as part of the Horizon Legacy Collection - 2026*
+*Developed for the Horizon Summer Internship Program - 2026*
